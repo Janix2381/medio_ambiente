@@ -1,0 +1,130 @@
+.nav-item{
+    font-size: large;
+}
+
+body{
+    background-color: black;
+}
+
+.gradient-text{
+    background: linear-gradient(75.1deg,  rgba(34,126,34,1) 6%, rgba(99,226,17,1) 84.3%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color:transparent;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.navbar{
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.nav-link.active{
+    background: linear-gradient(75.1deg,  rgba(34,126,34,1) 6%, rgba(99,226,17,1) 84.3%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color:transparent;}
+    
+    h1{
+        font-weight: bold;
+    }
+
+.cabezera1{
+    background-image: url(img/fondoambiente.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    color: rgb(0, 0, 0);
+}
+
+.cabezera2{
+    background-image: url(img/aguafondo.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cabezera3{
+    background-image: url(img/animalesfondo.webp);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cabezera4{
+    background-image: url(img/plasticosfondo.webp);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cabezera5{
+    background-image: url(img/reciclajefondo.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gradient-text1{
+    background: linear-gradient(75.1deg,  rgba(34,126,34,1) 6%, rgba(99,226,17,1) 84.3%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color:transparent;
+    font-weight: bold;
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.gradient-text2{
+    background: linear-gradient(75.1deg,  rgb(14, 9, 159) 6%, rgb(10, 210, 250) 84.3%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color:transparent;
+    font-weight: bold;
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.gradient-text3{
+    background: linear-gradient(75.1deg,  rgb(199, 153, 16) 6%, rgb(112, 66, 9) 84.3%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color:transparent;
+    font-weight: bold;
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.gradient-text4{
+    background: linear-gradient(75.1deg,  rgb(216, 68, 233) 6%, rgb(83, 14, 94) 84.3%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color:transparent;
+    font-weight: bold;
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.gradient-text5{
+    background: linear-gradient(75.1deg,  rgba(34,126,34,1) 6%, rgba(99,226,17,1) 84.3%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color:transparent;
+    font-weight: bold;
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+p{
+    color: #ffffff;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
